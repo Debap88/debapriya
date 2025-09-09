@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tags on </title>
+    <link>https://debap88.github.io/debapriya/tags/</link>
+    <description>Recent content in Tags on </description>
+    <image>
+      <title></title>
+      <url>https://debap88.github.io/debapriya/images/profile.jpg</url>
+      <link>https://debap88.github.io/debapriya/images/profile.jpg</link>
+    </image>
+    <generator>Hugo -- 0.125.7</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 20 Apr 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://debap88.github.io/debapriya/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Fitness</title>
+      <link>https://debap88.github.io/debapriya/tags/fitness/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://debap88.github.io/debapriya/tags/fitness/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Health</title>
+      <link>https://debap88.github.io/debapriya/tags/health/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://debap88.github.io/debapriya/tags/health/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Engineering</title>
+      <link>https://debap88.github.io/debapriya/tags/engineering/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://debap88.github.io/debapriya/tags/engineering/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Open-Source</title>
+      <link>https://debap88.github.io/debapriya/tags/open-source/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://debap88.github.io/debapriya/tags/open-source/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
